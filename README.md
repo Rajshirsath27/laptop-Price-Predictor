@@ -62,4 +62,3 @@ LAPTOP-PRICE-PREDICTOR
 - GPU Brand
 - Operating System
 
-- 
